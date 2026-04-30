@@ -1,0 +1,801 @@
+merchant_id,merchant_name,category,city
+MER_0001,Magar-Reddy,food,Mumbai
+MER_0002,Pai-Venkatesh,fashion,Pune
+MER_0003,"Kaul, Bali and Bhagat",food,Mumbai
+MER_0004,Murty Ltd,grocery,Pune
+MER_0005,Roy LLC,fashion,Mumbai
+MER_0006,"Yadav, Khanna and Chatterjee",electronics,Delhi
+MER_0007,"Chana, Mutti and Nagy",utilities,Mumbai
+MER_0008,"Comar, Ganesan and Sandhu",utilities,Pune
+MER_0009,Nath-Cherian,food,Delhi
+MER_0010,Bobal Ltd,fashion,Pune
+MER_0011,Sharaf Ltd,grocery,Kolkata
+MER_0012,Bhat-Mallick,utilities,Delhi
+MER_0013,"Vala, Tank and Thaman",utilities,Kolkata
+MER_0014,Mani Group,utilities,Kolkata
+MER_0015,Lad-Patla,food,Pune
+MER_0016,"Devi, Reddy and Chad",travel,Mumbai
+MER_0017,"Karpe, Taneja and Verma",utilities,Pune
+MER_0018,"Purohit, Pillay and Maharaj",food,Noida
+MER_0019,Ranganathan-Ramaswamy,travel,Mumbai
+MER_0020,Singhal PLC,travel,Delhi
+MER_0021,Nayak-Rattan,food,Noida
+MER_0022,"Ratti, Ghosh and Apte",electronics,Mumbai
+MER_0023,Ramakrishnan-Shah,utilities,Kolkata
+MER_0024,"Sidhu, Chaudry and Narasimhan",travel,Mumbai
+MER_0025,"Agate, Jain and Sem",utilities,Kolkata
+MER_0026,Padmanabhan Ltd,travel,Pune
+MER_0027,"Bath, Keer and Bhatia",food,Delhi
+MER_0028,Ratta-Sura,fashion,Pune
+MER_0029,"Sachar, Kibe and Baral",grocery,Noida
+MER_0030,"Saha, Gokhale and Kibe",electronics,Pune
+MER_0031,"Saini, Chauhan and Sen",travel,Delhi
+MER_0032,Varma-Mitra,food,Mumbai
+MER_0033,Chacko-Rege,electronics,Delhi
+MER_0034,Chaudhuri-Hans,utilities,Delhi
+MER_0035,Sankaran and Sons,food,Noida
+MER_0036,"Sengupta, Mahajan and Dube",electronics,Delhi
+MER_0037,Som-Narayanan,food,Mumbai
+MER_0038,Sampath Ltd,travel,Pune
+MER_0039,"Talwar, Lanka and Rai",electronics,Noida
+MER_0040,Aurora-Khanna,electronics,Noida
+MER_0041,Brar-Chadha,utilities,Kolkata
+MER_0042,Dugal-Lad,utilities,Pune
+MER_0043,"Ramaswamy, Saxena and Mukhopadhyay",electronics,Noida
+MER_0044,Parikh-Pall,electronics,Kolkata
+MER_0045,Khanna-Ratti,travel,Mumbai
+MER_0046,Chaudry-Muni,fashion,Delhi
+MER_0047,Deo-Tak,electronics,Kolkata
+MER_0048,Bhat Inc,electronics,Mumbai
+MER_0049,"Uppal, Badal and Vig",electronics,Noida
+MER_0050,"Vohra, Basu and Gaba",travel,Pune
+MER_0051,"Ranganathan, Pau and Deo",travel,Kolkata
+MER_0052,"Saini, Bhavsar and Grover",food,Noida
+MER_0053,Ramanathan-Bera,fashion,Noida
+MER_0054,"Taneja, Baral and Pai",travel,Pune
+MER_0055,Thakkar-Pandit,electronics,Kolkata
+MER_0056,"Kakar, Gill and Vora",utilities,Noida
+MER_0057,Dhillon Group,electronics,Kolkata
+MER_0058,"Brahmbhatt, Sarma and Divan",fashion,Noida
+MER_0059,Aurora Group,grocery,Noida
+MER_0060,Bhakta-Mannan,electronics,Noida
+MER_0061,Tara-Jhaveri,grocery,Kolkata
+MER_0062,Anand and Sons,grocery,Mumbai
+MER_0063,Roy-Ghosh,utilities,Delhi
+MER_0064,Sarin-Dugar,grocery,Pune
+MER_0065,Yohannan-Din,food,Noida
+MER_0066,Savant-Jha,electronics,Noida
+MER_0067,Gopal Ltd,food,Mumbai
+MER_0068,Borah-Borah,fashion,Noida
+MER_0069,Nazareth-Lata,electronics,Mumbai
+MER_0070,Bhandari-Nayak,travel,Delhi
+MER_0071,Sangha Group,food,Kolkata
+MER_0072,Sahni Ltd,food,Noida
+MER_0073,Raman LLC,food,Delhi
+MER_0074,"Bora, Lall and Pal",utilities,Pune
+MER_0075,Bakshi-Roy,fashion,Mumbai
+MER_0076,"Srinivas, Khare and Nagarajan",grocery,Mumbai
+MER_0077,Kalla Ltd,fashion,Mumbai
+MER_0078,"Rajagopal, Borde and Khalsa",electronics,Pune
+MER_0079,Munshi LLC,grocery,Pune
+MER_0080,Radhakrishnan-Goyal,fashion,Pune
+MER_0081,Chauhan Ltd,food,Kolkata
+MER_0082,Doctor LLC,food,Delhi
+MER_0083,Salvi-Sama,electronics,Kolkata
+MER_0084,Hari-Bhalla,electronics,Delhi
+MER_0085,"Bahl, Doctor and Panchal",grocery,Delhi
+MER_0086,Agarwal-Gola,utilities,Pune
+MER_0087,Vig-Bajwa,fashion,Noida
+MER_0088,Kibe-Golla,electronics,Noida
+MER_0089,"Chaudhary, Doctor and Karan",electronics,Pune
+MER_0090,"Bhat, Sawhney and Misra",utilities,Noida
+MER_0091,Sem LLC,electronics,Pune
+MER_0092,"Tiwari, Dara and Patla",travel,Pune
+MER_0093,"Rama, Ganguly and Chander",travel,Noida
+MER_0094,"Rege, Basu and Iyer",electronics,Delhi
+MER_0095,Puri Group,travel,Kolkata
+MER_0096,Zacharia Group,utilities,Delhi
+MER_0097,"Ghose, Kumer and Date",travel,Pune
+MER_0098,Chhabra-Chhabra,fashion,Pune
+MER_0099,"Dewan, Balan and Grewal",grocery,Pune
+MER_0100,Oak LLC,grocery,Noida
+MER_0101,"Upadhyay, Lal and Barad",food,Mumbai
+MER_0102,Bhakta PLC,grocery,Noida
+MER_0103,Sandhu Group,travel,Delhi
+MER_0104,"Lad, Ganesh and Mistry",fashion,Kolkata
+MER_0105,Minhas-Apte,fashion,Noida
+MER_0106,Kant-Narula,food,Kolkata
+MER_0107,Nair and Sons,fashion,Noida
+MER_0108,Dhingra Inc,utilities,Mumbai
+MER_0109,Shankar Group,grocery,Delhi
+MER_0110,"Bhavsar, Bhat and Deo",utilities,Pune
+MER_0111,"Dalal, Atwal and Rama",utilities,Mumbai
+MER_0112,"Kar, Ramakrishnan and Banerjee",utilities,Delhi
+MER_0113,Chakrabarti Ltd,electronics,Pune
+MER_0114,Hans PLC,fashion,Delhi
+MER_0115,"Ramanathan, Grewal and Sheth",utilities,Pune
+MER_0116,Patla and Sons,travel,Mumbai
+MER_0117,Agarwal-Keer,food,Noida
+MER_0118,Doshi Ltd,travel,Pune
+MER_0119,Krishnamurthy-Pandit,travel,Noida
+MER_0120,"Bedi, Bava and Issac",fashion,Kolkata
+MER_0121,Taneja-Mallick,grocery,Pune
+MER_0122,"Kumar, Kunda and Murthy",electronics,Delhi
+MER_0123,Rattan-Mukhopadhyay,grocery,Noida
+MER_0124,Joshi Inc,utilities,Pune
+MER_0125,Subramaniam-Dara,electronics,Kolkata
+MER_0126,Dhingra-Nanda,utilities,Mumbai
+MER_0127,Singhal Group,utilities,Pune
+MER_0128,Chawla Group,fashion,Pune
+MER_0129,"De, Narasimhan and Jayaraman",utilities,Delhi
+MER_0130,Sarraf-Chaudhary,fashion,Kolkata
+MER_0131,"Keer, De and Kota",travel,Mumbai
+MER_0132,"Chokshi, Rout and Trivedi",fashion,Kolkata
+MER_0133,Vasa-Bajaj,travel,Kolkata
+MER_0134,Sampath PLC,electronics,Delhi
+MER_0135,Rout Ltd,food,Noida
+MER_0136,Baral-Sankaran,food,Kolkata
+MER_0137,Borde LLC,utilities,Pune
+MER_0138,Kohli-Keer,utilities,Kolkata
+MER_0139,"Suresh, Saxena and Jha",food,Mumbai
+MER_0140,"Choudhary, Chokshi and Srivastava",food,Delhi
+MER_0141,"Mander, Sethi and Setty",fashion,Kolkata
+MER_0142,Bhatt LLC,utilities,Kolkata
+MER_0143,"Khurana, Radhakrishnan and Hans",travel,Delhi
+MER_0144,Sridhar and Sons,food,Kolkata
+MER_0145,Choudhary-Mann,fashion,Mumbai
+MER_0146,Krish and Sons,grocery,Mumbai
+MER_0147,Oommen-Andra,food,Noida
+MER_0148,Sami-Sha,electronics,Pune
+MER_0149,Mannan Ltd,travel,Mumbai
+MER_0150,"Gulati, Bera and Kunda",electronics,Noida
+MER_0151,Pandey PLC,electronics,Noida
+MER_0152,Gera-Gola,food,Mumbai
+MER_0153,Verma LLC,travel,Delhi
+MER_0154,"Sen, Konda and Padmanabhan",electronics,Delhi
+MER_0155,Balay and Sons,electronics,Kolkata
+MER_0156,"Sule, Bali and Ratta",food,Kolkata
+MER_0157,"Mohanty, Tara and Karpe",utilities,Delhi
+MER_0158,Kale Ltd,utilities,Delhi
+MER_0159,Tripathi Inc,fashion,Kolkata
+MER_0160,Dada Group,fashion,Kolkata
+MER_0161,"Kulkarni, Sant and Narayanan",fashion,Noida
+MER_0162,Bhattacharyya Group,fashion,Delhi
+MER_0163,"Mittal, Garde and Babu",grocery,Delhi
+MER_0164,"Chanda, Dugal and Dara",electronics,Pune
+MER_0165,Pant LLC,travel,Noida
+MER_0166,"Gour, Kurian and Dani",electronics,Noida
+MER_0167,Walla Ltd,food,Kolkata
+MER_0168,"Toor, Cheema and Oommen",utilities,Mumbai
+MER_0169,Krishna-Naidu,travel,Mumbai
+MER_0170,"Prabhakar, Tailor and Tailor",electronics,Noida
+MER_0171,Handa-Hayre,fashion,Pune
+MER_0172,Gaba Ltd,utilities,Pune
+MER_0173,Arya and Sons,utilities,Kolkata
+MER_0174,Rege-Peri,utilities,Pune
+MER_0175,Chand and Sons,grocery,Kolkata
+MER_0176,Acharya-Sagar,food,Kolkata
+MER_0177,"Sharma, Bora and Panchal",electronics,Noida
+MER_0178,Kohli Group,electronics,Pune
+MER_0179,Balan-Basak,food,Kolkata
+MER_0180,Madan LLC,utilities,Pune
+MER_0181,"Saha, Rana and Kadakia",grocery,Mumbai
+MER_0182,Vig Inc,utilities,Kolkata
+MER_0183,D’Alia-Chahal,fashion,Delhi
+MER_0184,Deshmukh-Sachdeva,travel,Kolkata
+MER_0185,Thakur Inc,grocery,Pune
+MER_0186,Patla-Sami,utilities,Delhi
+MER_0187,"Minhas, Handa and Pillai",utilities,Noida
+MER_0188,Vala Ltd,utilities,Mumbai
+MER_0189,"Kaur, Ben and Kala",food,Mumbai
+MER_0190,Morar-Vohra,travel,Mumbai
+MER_0191,Ramakrishnan Inc,travel,Kolkata
+MER_0192,Mohan PLC,food,Kolkata
+MER_0193,Ganesan-Sinha,fashion,Pune
+MER_0194,Bumb-Balasubramanian,grocery,Mumbai
+MER_0195,Apte-Wali,food,Pune
+MER_0196,"Bhatti, Borah and Raj",utilities,Pune
+MER_0197,Halder and Sons,food,Mumbai
+MER_0198,Raju-Gala,food,Pune
+MER_0199,Mody-Mitter,electronics,Kolkata
+MER_0200,Murty-Srivastava,electronics,Delhi
+MER_0201,"Krishnan, Sawhney and Vala",food,Pune
+MER_0202,Vaidya Ltd,electronics,Noida
+MER_0203,Bala PLC,travel,Delhi
+MER_0204,"Khalsa, Seshadri and Chopra",grocery,Kolkata
+MER_0205,Murty-Bhattacharyya,grocery,Kolkata
+MER_0206,Dhawan-Borah,electronics,Pune
+MER_0207,Chander-Solanki,grocery,Pune
+MER_0208,Thaman-Bakshi,travel,Noida
+MER_0209,Garde PLC,grocery,Delhi
+MER_0210,Sethi-Gokhale,travel,Mumbai
+MER_0211,Sodhi Group,fashion,Mumbai
+MER_0212,"Munshi, Edwin and Deshpande",utilities,Pune
+MER_0213,Guha-Mann,utilities,Kolkata
+MER_0214,Shanker-Som,travel,Mumbai
+MER_0215,Mukhopadhyay LLC,fashion,Pune
+MER_0216,"Tata, Shroff and Vala",utilities,Kolkata
+MER_0217,Bakshi-Palla,travel,Mumbai
+MER_0218,Prabhakar Group,fashion,Mumbai
+MER_0219,Deep Ltd,travel,Mumbai
+MER_0220,Deshmukh-Dara,grocery,Noida
+MER_0221,Zacharia Ltd,fashion,Pune
+MER_0222,Aggarwal LLC,travel,Mumbai
+MER_0223,Rao-Prabhakar,grocery,Delhi
+MER_0224,Kumer-Malhotra,grocery,Pune
+MER_0225,Dewan-Basu,food,Pune
+MER_0226,"Agarwal, Raman and Wagle",fashion,Kolkata
+MER_0227,Doshi-Bora,travel,Kolkata
+MER_0228,"Nagi, Dyal and Sachar",electronics,Mumbai
+MER_0229,"Bawa, Bains and Mani",utilities,Delhi
+MER_0230,Dhillon Group,fashion,Delhi
+MER_0231,"Wali, Banik and Brar",travel,Pune
+MER_0232,"Char, Bawa and Agrawal",fashion,Mumbai
+MER_0233,Chander-Balakrishnan,fashion,Delhi
+MER_0234,Jain Ltd,electronics,Noida
+MER_0235,Goyal and Sons,fashion,Mumbai
+MER_0236,Walla-Goda,fashion,Delhi
+MER_0237,Mishra PLC,food,Kolkata
+MER_0238,"Datta, Bahri and Chowdhury",food,Pune
+MER_0239,"Reddy, Lad and Cherian",fashion,Delhi
+MER_0240,Nazareth-Doctor,electronics,Noida
+MER_0241,"Menon, Dani and Raval",electronics,Kolkata
+MER_0242,"Sandal, Barad and Modi",travel,Kolkata
+MER_0243,Gade-Barad,travel,Delhi
+MER_0244,"Karan, Sule and Munshi",food,Noida
+MER_0245,Gala and Sons,fashion,Pune
+MER_0246,Pingle-Khurana,grocery,Delhi
+MER_0247,"Zachariah, Palla and Ramanathan",travel,Delhi
+MER_0248,Puri-Vaidya,electronics,Pune
+MER_0249,Parekh LLC,electronics,Delhi
+MER_0250,"Rattan, Kakar and Sanghvi",food,Mumbai
+MER_0251,Bhakta-Borde,fashion,Noida
+MER_0252,"Bhatnagar, Sinha and Sibal",electronics,Kolkata
+MER_0253,"Dugar, Sodhi and Parmer",utilities,Pune
+MER_0254,Kapoor Inc,grocery,Noida
+MER_0255,Minhas and Sons,grocery,Mumbai
+MER_0256,"Ramaswamy, Nath and Nagi",utilities,Delhi
+MER_0257,Chaudhuri and Sons,food,Kolkata
+MER_0258,Korpal LLC,utilities,Kolkata
+MER_0259,"Andra, Ganesan and Bassi",electronics,Delhi
+MER_0260,Banerjee-Aggarwal,food,Mumbai
+MER_0261,Rajan PLC,utilities,Delhi
+MER_0262,"Sarraf, Lal and Kibe",electronics,Mumbai
+MER_0263,"Din, Mani and Nayak",utilities,Kolkata
+MER_0264,Issac Group,grocery,Kolkata
+MER_0265,Borra-Ranganathan,travel,Delhi
+MER_0266,"Rama, Rastogi and Shere",food,Pune
+MER_0267,Datta-Hayer,food,Pune
+MER_0268,Badami Inc,food,Pune
+MER_0269,"Sunder, Kara and Kulkarni",electronics,Mumbai
+MER_0270,"Sanghvi, Sabharwal and Chand",fashion,Noida
+MER_0271,Khatri-Ramakrishnan,food,Mumbai
+MER_0272,"Mody, Iyer and Narang",grocery,Noida
+MER_0273,"De, Varty and Jain",fashion,Pune
+MER_0274,Rau Inc,food,Mumbai
+MER_0275,Chandran-Sen,food,Delhi
+MER_0276,Kala LLC,fashion,Mumbai
+MER_0277,Devan Ltd,grocery,Pune
+MER_0278,Balan-Merchant,electronics,Mumbai
+MER_0279,Chaudhry-Randhawa,travel,Pune
+MER_0280,"Bhatnagar, Dhar and Kalita",fashion,Kolkata
+MER_0281,"Saha, Koshy and Toor",grocery,Kolkata
+MER_0282,Behl Inc,fashion,Pune
+MER_0283,Ratti LLC,utilities,Noida
+MER_0284,"Swamy, Singh and Chopra",food,Mumbai
+MER_0285,"Seth, Ratti and Sandal",utilities,Delhi
+MER_0286,"Ramakrishnan, Varkey and Bahl",fashion,Kolkata
+MER_0287,Rege Group,utilities,Kolkata
+MER_0288,"Wable, Sen and Walia",grocery,Noida
+MER_0289,"Ramesh, Chandra and Dutt",utilities,Pune
+MER_0290,Ray-Ganguly,grocery,Noida
+MER_0291,Sahni Group,utilities,Kolkata
+MER_0292,Chaudhry Inc,fashion,Mumbai
+MER_0293,Rana-Dave,electronics,Delhi
+MER_0294,"Nagar, Jayaraman and Char",electronics,Delhi
+MER_0295,Behl LLC,fashion,Kolkata
+MER_0296,Varkey Group,food,Noida
+MER_0297,"Manne, Ratta and Chatterjee",fashion,Kolkata
+MER_0298,"Parmer, Palla and Acharya",fashion,Kolkata
+MER_0299,Seth-Peri,grocery,Pune
+MER_0300,Ravel PLC,electronics,Mumbai
+MER_0301,Srinivas and Sons,electronics,Delhi
+MER_0302,Loyal PLC,electronics,Delhi
+MER_0303,Borah-Sundaram,food,Pune
+MER_0304,Mitter Inc,utilities,Pune
+MER_0305,Walia PLC,travel,Mumbai
+MER_0306,"Kanda, Choudhury and Naik",food,Pune
+MER_0307,"Khurana, De and Goswami",travel,Mumbai
+MER_0308,"Sule, Raghavan and Rai",food,Mumbai
+MER_0309,"Taneja, Chadha and Raja",grocery,Mumbai
+MER_0310,"Pathak, Cherian and Balasubramanian",grocery,Kolkata
+MER_0311,Nagy-Khalsa,travel,Mumbai
+MER_0312,"Palla, Varty and Murty",utilities,Kolkata
+MER_0313,Ahluwalia LLC,utilities,Noida
+MER_0314,Prakash-Oza,electronics,Delhi
+MER_0315,Chokshi Group,food,Kolkata
+MER_0316,Pillai Inc,utilities,Noida
+MER_0317,"Pandit, Rana and Ahluwalia",food,Mumbai
+MER_0318,"Keer, More and Naidu",utilities,Kolkata
+MER_0319,Manda-Bose,travel,Kolkata
+MER_0320,Wason-Reddy,fashion,Delhi
+MER_0321,Sen PLC,food,Pune
+MER_0322,Sahni PLC,electronics,Noida
+MER_0323,Kade Group,utilities,Noida
+MER_0324,Bera and Sons,electronics,Pune
+MER_0325,Bhagat-Kapoor,grocery,Mumbai
+MER_0326,Chahal Inc,utilities,Kolkata
+MER_0327,Sheth-Bassi,travel,Kolkata
+MER_0328,Batra-Soni,fashion,Noida
+MER_0329,Rai-Mane,travel,Pune
+MER_0330,Ganesh Group,travel,Mumbai
+MER_0331,Sachdeva Inc,food,Noida
+MER_0332,Narayan-Aurora,grocery,Pune
+MER_0333,Ramachandran LLC,electronics,Delhi
+MER_0334,Kumer Inc,travel,Pune
+MER_0335,"Keer, Gaba and Biswas",electronics,Kolkata
+MER_0336,Chauhan LLC,electronics,Delhi
+MER_0337,Sibal Group,fashion,Delhi
+MER_0338,Varghese-Mitra,food,Delhi
+MER_0339,"Kumer, Chander and Venkatesh",travel,Kolkata
+MER_0340,"Padmanabhan, Sanghvi and Halder",food,Noida
+MER_0341,Soni PLC,fashion,Noida
+MER_0342,Dube Group,travel,Mumbai
+MER_0343,Raman Ltd,fashion,Kolkata
+MER_0344,Apte Ltd,fashion,Pune
+MER_0345,"Iyengar, Chaudhary and Dutta",food,Kolkata
+MER_0346,Suri-Edwin,food,Delhi
+MER_0347,Mander and Sons,travel,Noida
+MER_0348,Mohan-Kalita,electronics,Noida
+MER_0349,Sridhar LLC,travel,Noida
+MER_0350,Dhaliwal-Naik,electronics,Pune
+MER_0351,Aurora Group,grocery,Pune
+MER_0352,Yogi-Dyal,food,Kolkata
+MER_0353,"Narang, Mallick and Sidhu",food,Delhi
+MER_0354,Sethi Inc,electronics,Noida
+MER_0355,"Viswanathan, Bora and Mohan",electronics,Pune
+MER_0356,"Mukhopadhyay, Iyengar and Dar",utilities,Kolkata
+MER_0357,Murty Inc,grocery,Delhi
+MER_0358,Rajan-Singhal,utilities,Pune
+MER_0359,Ganesh Group,fashion,Mumbai
+MER_0360,Biswas-Kanda,utilities,Kolkata
+MER_0361,Dey-Butala,utilities,Pune
+MER_0362,"Shenoy, Yohannan and Sabharwal",grocery,Kolkata
+MER_0363,Kakar-Seth,fashion,Pune
+MER_0364,Garde Ltd,travel,Kolkata
+MER_0365,Randhawa PLC,fashion,Mumbai
+MER_0366,"Bassi, Krishnan and Rajagopalan",grocery,Pune
+MER_0367,Deshmukh-Kota,travel,Pune
+MER_0368,Bala Group,fashion,Mumbai
+MER_0369,Chawla LLC,electronics,Kolkata
+MER_0370,"Atwal, Dasgupta and Oak",food,Delhi
+MER_0371,D’Alia Inc,food,Kolkata
+MER_0372,"Loke, Bhalla and Bhatt",food,Delhi
+MER_0373,"Dutta, Pau and Mody",travel,Noida
+MER_0374,"Rajagopal, Patil and Virk",travel,Kolkata
+MER_0375,Varughese Inc,grocery,Mumbai
+MER_0376,Mitter Group,food,Delhi
+MER_0377,Shere Ltd,fashion,Pune
+MER_0378,"Mander, Morar and Vala",food,Delhi
+MER_0379,Kakar-Chana,food,Kolkata
+MER_0380,Kade and Sons,fashion,Mumbai
+MER_0381,Khare PLC,food,Kolkata
+MER_0382,Buch-Natt,utilities,Pune
+MER_0383,"Shere, Narayan and Sunder",electronics,Pune
+MER_0384,"Kapur, Kapoor and Verma",food,Noida
+MER_0385,Gour-Mangat,food,Mumbai
+MER_0386,Wable-Bajwa,food,Kolkata
+MER_0387,Loyal PLC,travel,Pune
+MER_0388,"Subramaniam, Singh and Khosla",electronics,Kolkata
+MER_0389,Loke-Oommen,grocery,Noida
+MER_0390,"Sankaran, Bhatti and Bera",grocery,Pune
+MER_0391,Chander and Sons,travel,Delhi
+MER_0392,Taneja Group,electronics,Noida
+MER_0393,"Rout, Khanna and Randhawa",food,Pune
+MER_0394,Sundaram-Balay,utilities,Delhi
+MER_0395,"Halder, Bhandari and Devan",electronics,Delhi
+MER_0396,"Raghavan, Ben and Barad",utilities,Kolkata
+MER_0397,"Kaul, Buch and Pant",grocery,Mumbai
+MER_0398,Sachdeva-Mani,utilities,Delhi
+MER_0399,"Sagar, Roy and Dalal",food,Kolkata
+MER_0400,Nayar Inc,grocery,Noida
+MER_0401,Korpal LLC,food,Kolkata
+MER_0402,Mishra-Basak,food,Pune
+MER_0403,"Thakkar, Tandon and Narula",utilities,Delhi
+MER_0404,Sethi-Saxena,food,Noida
+MER_0405,Sanghvi-Banerjee,grocery,Pune
+MER_0406,Dara Inc,grocery,Pune
+MER_0407,Koshy-Khatri,travel,Kolkata
+MER_0408,Vaidya Ltd,grocery,Delhi
+MER_0409,Dugar Group,grocery,Pune
+MER_0410,"Wali, Batra and Brar",food,Noida
+MER_0411,Khosla LLC,electronics,Pune
+MER_0412,Gola Ltd,electronics,Kolkata
+MER_0413,Anand Ltd,food,Noida
+MER_0414,Barman LLC,travel,Kolkata
+MER_0415,Kannan Inc,food,Noida
+MER_0416,Gokhale Group,electronics,Mumbai
+MER_0417,Pillay LLC,utilities,Kolkata
+MER_0418,Kapadia PLC,utilities,Pune
+MER_0419,Karpe-Sethi,utilities,Mumbai
+MER_0420,Baria-Palla,food,Pune
+MER_0421,"Prabhakar, Cheema and Keer",grocery,Noida
+MER_0422,"Parmar, Murty and Bhat",utilities,Mumbai
+MER_0423,Sridhar Inc,grocery,Pune
+MER_0424,Singhal Inc,travel,Mumbai
+MER_0425,"Devan, Bora and Bhat",travel,Kolkata
+MER_0426,Balakrishnan Ltd,food,Pune
+MER_0427,Sanghvi-Kara,food,Noida
+MER_0428,Garg-Sarna,electronics,Mumbai
+MER_0429,Bansal Inc,fashion,Pune
+MER_0430,Bal Group,grocery,Pune
+MER_0431,Grover-Mallick,travel,Noida
+MER_0432,"Jaggi, Choudhary and Choudhry",utilities,Delhi
+MER_0433,Rau-Tripathi,electronics,Noida
+MER_0434,Ganguly-Dewan,grocery,Mumbai
+MER_0435,"Gole, Verma and Om",fashion,Mumbai
+MER_0436,Deshmukh LLC,utilities,Delhi
+MER_0437,Lanka Inc,utilities,Mumbai
+MER_0438,Manne and Sons,travel,Delhi
+MER_0439,Natarajan LLC,fashion,Noida
+MER_0440,Chad Inc,utilities,Delhi
+MER_0441,"Swamy, Khanna and Mittal",food,Pune
+MER_0442,Parsa Ltd,food,Kolkata
+MER_0443,Master Inc,utilities,Noida
+MER_0444,Majumdar-Karpe,food,Mumbai
+MER_0445,Sachdev-Lala,utilities,Mumbai
+MER_0446,Prakash-Rattan,fashion,Delhi
+MER_0447,Rege-Ray,fashion,Mumbai
+MER_0448,Doshi Group,food,Kolkata
+MER_0449,Ravi-Thaman,electronics,Delhi
+MER_0450,Dave PLC,grocery,Mumbai
+MER_0451,Rau-Hari,grocery,Mumbai
+MER_0452,Salvi and Sons,travel,Delhi
+MER_0453,"Mangal, Sur and Ganesan",utilities,Delhi
+MER_0454,Bora PLC,electronics,Noida
+MER_0455,"Mall, Sachdeva and Narula",utilities,Mumbai
+MER_0456,"Prabhakar, Murty and Chaudhary",grocery,Noida
+MER_0457,"Bera, Oak and Nigam",travel,Kolkata
+MER_0458,Bose Group,travel,Delhi
+MER_0459,Sheth-Madan,fashion,Pune
+MER_0460,Bedi-Krish,food,Kolkata
+MER_0461,Lall-Sur,grocery,Delhi
+MER_0462,Kala Inc,food,Pune
+MER_0463,Murthy and Sons,travel,Kolkata
+MER_0464,"Deo, Mangat and Kale",travel,Kolkata
+MER_0465,Zacharia-Mohanty,grocery,Noida
+MER_0466,"Aurora, Batra and Kapoor",electronics,Mumbai
+MER_0467,Khosla-Shroff,utilities,Mumbai
+MER_0468,Srinivas PLC,fashion,Pune
+MER_0469,Divan-Gade,food,Mumbai
+MER_0470,Bhavsar PLC,fashion,Pune
+MER_0471,Singhal-Sane,travel,Kolkata
+MER_0472,Nayar-Bhandari,fashion,Delhi
+MER_0473,"Oak, Mital and Kota",electronics,Pune
+MER_0474,Gokhale Ltd,utilities,Pune
+MER_0475,"Amble, Kota and Manne",fashion,Delhi
+MER_0476,Vaidya-Desai,grocery,Pune
+MER_0477,"Dutt, Chandra and Jayaraman",electronics,Noida
+MER_0478,Basak-Bobal,food,Mumbai
+MER_0479,Sodhi-Sur,travel,Noida
+MER_0480,"Doshi, Bumb and Narang",travel,Kolkata
+MER_0481,Cheema-Tripathi,utilities,Noida
+MER_0482,Loke Ltd,grocery,Mumbai
+MER_0483,Srivastava-Raghavan,food,Pune
+MER_0484,Som LLC,fashion,Pune
+MER_0485,Saha-Pall,utilities,Noida
+MER_0486,Pal Group,food,Noida
+MER_0487,Parmer LLC,utilities,Pune
+MER_0488,Ramaswamy-Chahal,electronics,Delhi
+MER_0489,Raval-Barad,food,Pune
+MER_0490,"Rana, Seth and Mammen",food,Noida
+MER_0491,Hari LLC,utilities,Delhi
+MER_0492,Srinivas PLC,electronics,Kolkata
+MER_0493,Iyengar Ltd,grocery,Mumbai
+MER_0494,Oak-Barman,food,Mumbai
+MER_0495,Bhasin Ltd,utilities,Mumbai
+MER_0496,Kohli LLC,utilities,Noida
+MER_0497,Comar Group,electronics,Noida
+MER_0498,"Butala, Mitter and Seshadri",electronics,Mumbai
+MER_0499,Sane Group,grocery,Pune
+MER_0500,Chaudry-Bakshi,utilities,Mumbai
+MER_0501,Om-Rastogi,grocery,Kolkata
+MER_0502,"Mittal, Chada and Narain",fashion,Mumbai
+MER_0503,"Sahni, Samra and Gaba",food,Noida
+MER_0504,"Mitra, Ghosh and Sankar",food,Pune
+MER_0505,Sathe Ltd,travel,Delhi
+MER_0506,"Jani, Som and Pingle",travel,Noida
+MER_0507,Acharya-Venkataraman,fashion,Mumbai
+MER_0508,"Venkataraman, Bassi and Krishnamurthy",travel,Pune
+MER_0509,"Tailor, Kumer and Deshpande",utilities,Mumbai
+MER_0510,Om-Kumar,travel,Noida
+MER_0511,Dhingra Ltd,utilities,Delhi
+MER_0512,"Pal, Baral and Parmer",fashion,Kolkata
+MER_0513,"Gill, Mall and Bath",fashion,Kolkata
+MER_0514,"Gill, Rao and Bala",fashion,Delhi
+MER_0515,"Krishnan, Sarkar and Nayar",utilities,Pune
+MER_0516,Bhatnagar-Singhal,fashion,Kolkata
+MER_0517,Raman and Sons,grocery,Pune
+MER_0518,Deo-Narayan,grocery,Pune
+MER_0519,Nayar-Garg,grocery,Mumbai
+MER_0520,Bath-Nagarajan,grocery,Noida
+MER_0521,"Wable, Tiwari and Kala",electronics,Delhi
+MER_0522,"Ramakrishnan, Bakshi and Venkataraman",food,Delhi
+MER_0523,"Brahmbhatt, Narang and Sood",travel,Kolkata
+MER_0524,Biswas-Vohra,food,Delhi
+MER_0525,"Narang, Patil and Bala",utilities,Mumbai
+MER_0526,Kala-Brar,grocery,Noida
+MER_0527,Tella-Balay,fashion,Mumbai
+MER_0528,"Solanki, Devan and Mody",utilities,Pune
+MER_0529,Pall-Gala,travel,Delhi
+MER_0530,Wagle-Khosla,utilities,Kolkata
+MER_0531,Ramaswamy-Balasubramanian,fashion,Kolkata
+MER_0532,Balan Ltd,electronics,Pune
+MER_0533,Bala PLC,travel,Mumbai
+MER_0534,Bhatt-Menon,grocery,Noida
+MER_0535,Gala-Chauhan,food,Noida
+MER_0536,Mitter PLC,food,Pune
+MER_0537,Khatri-Acharya,fashion,Noida
+MER_0538,"Kanda, Saini and Kohli",electronics,Delhi
+MER_0539,Din Group,electronics,Pune
+MER_0540,"Pingle, Nayar and Vala",utilities,Mumbai
+MER_0541,Butala PLC,utilities,Delhi
+MER_0542,Chowdhury-Pall,food,Kolkata
+MER_0543,Rajagopalan Group,travel,Noida
+MER_0544,Acharya and Sons,grocery,Kolkata
+MER_0545,"Bandi, Tank and Anne",electronics,Pune
+MER_0546,Narasimhan PLC,travel,Pune
+MER_0547,"Kadakia, Agate and Shan",travel,Delhi
+MER_0548,Varma and Sons,food,Pune
+MER_0549,"Rajagopalan, Gokhale and Hegde",travel,Pune
+MER_0550,Krish Ltd,travel,Delhi
+MER_0551,"Gill, Chanda and Padmanabhan",grocery,Noida
+MER_0552,Narasimhan-Raju,fashion,Pune
+MER_0553,"Varkey, Contractor and Bassi",electronics,Mumbai
+MER_0554,"Khosla, Ahluwalia and Bhargava",electronics,Delhi
+MER_0555,Prashad and Sons,electronics,Noida
+MER_0556,Shere-Mandal,electronics,Noida
+MER_0557,"Dube, Kaur and Solanki",fashion,Kolkata
+MER_0558,Kumar-Loyal,food,Kolkata
+MER_0559,Biswas Ltd,grocery,Delhi
+MER_0560,"Prakash, Baral and Nayak",electronics,Pune
+MER_0561,"Bakshi, Dayal and Parsa",travel,Kolkata
+MER_0562,"Nagy, Bahri and Shetty",electronics,Pune
+MER_0563,Lala-Amble,travel,Mumbai
+MER_0564,"Cheema, Khatri and Bajaj",food,Delhi
+MER_0565,Tak Ltd,grocery,Pune
+MER_0566,"Hayer, Mishra and Shetty",travel,Kolkata
+MER_0567,Chahal-Saxena,grocery,Mumbai
+MER_0568,Baral-Vaidya,electronics,Mumbai
+MER_0569,"Jha, Toor and Ramachandran",fashion,Pune
+MER_0570,Prabhakar-Dugal,grocery,Mumbai
+MER_0571,"Saran, Comar and Badal",fashion,Delhi
+MER_0572,Varma-More,food,Noida
+MER_0573,"Jha, Thaker and Dara",electronics,Noida
+MER_0574,Natarajan-Kumar,fashion,Delhi
+MER_0575,"Swamy, Rout and Ghosh",travel,Mumbai
+MER_0576,Vasa Ltd,travel,Mumbai
+MER_0577,Jha-Gaba,travel,Mumbai
+MER_0578,Kakar LLC,electronics,Pune
+MER_0579,Varkey-Shetty,grocery,Delhi
+MER_0580,Chatterjee PLC,food,Pune
+MER_0581,Cherian-Chatterjee,electronics,Pune
+MER_0582,"Solanki, Kapoor and Bhatt",electronics,Pune
+MER_0583,Butala-Chada,electronics,Delhi
+MER_0584,"Nagarajan, Soman and Dutt",food,Kolkata
+MER_0585,Mangal Group,fashion,Pune
+MER_0586,"Banik, Sarkar and Suri",food,Mumbai
+MER_0587,Dalal-Jain,fashion,Kolkata
+MER_0588,Dora Ltd,electronics,Noida
+MER_0589,Master-Arya,travel,Pune
+MER_0590,Bawa-Venkatesh,travel,Mumbai
+MER_0591,Banerjee-Anne,grocery,Mumbai
+MER_0592,"Sarkar, Sinha and Viswanathan",food,Delhi
+MER_0593,Pai-Shah,grocery,Noida
+MER_0594,Sandal Inc,food,Mumbai
+MER_0595,Borah LLC,grocery,Noida
+MER_0596,"Som, Nayak and Bhatt",utilities,Mumbai
+MER_0597,Wagle-Murty,fashion,Delhi
+MER_0598,"Apte, Hora and Merchant",utilities,Noida
+MER_0599,Warrior Inc,fashion,Mumbai
+MER_0600,"Rout, Nayak and Hayre",utilities,Mumbai
+MER_0601,Sharma-Kanda,food,Pune
+MER_0602,"Venkatesh, Sabharwal and Bassi",travel,Noida
+MER_0603,Suresh-Dass,electronics,Kolkata
+MER_0604,"Pathak, Chakrabarti and Gopal",food,Noida
+MER_0605,Kota PLC,food,Delhi
+MER_0606,Gill and Sons,fashion,Pune
+MER_0607,"Varughese, Dutt and Goda",electronics,Noida
+MER_0608,"Pant, Malhotra and Sama",grocery,Mumbai
+MER_0609,Mitra-Nath,fashion,Mumbai
+MER_0610,Iyer Inc,travel,Delhi
+MER_0611,Minhas-Bhatt,fashion,Pune
+MER_0612,Saraf and Sons,fashion,Kolkata
+MER_0613,Lanka-Chada,electronics,Noida
+MER_0614,Bose-Warrior,fashion,Delhi
+MER_0615,Chawla Ltd,grocery,Mumbai
+MER_0616,Baral PLC,utilities,Kolkata
+MER_0617,Dave-Loyal,travel,Kolkata
+MER_0618,Raghavan Ltd,food,Pune
+MER_0619,Mallick LLC,food,Mumbai
+MER_0620,"Chana, Bali and Sane",electronics,Delhi
+MER_0621,"Gara, Savant and Ravel",electronics,Delhi
+MER_0622,"Narula, Nagarajan and Chhabra",fashion,Delhi
+MER_0623,Swaminathan Inc,food,Mumbai
+MER_0624,Parmar LLC,fashion,Noida
+MER_0625,Srinivasan Inc,travel,Pune
+MER_0626,Borah-Agrawal,utilities,Pune
+MER_0627,Bhakta-Rajan,travel,Delhi
+MER_0628,Bose-Gopal,food,Noida
+MER_0629,Pai Inc,grocery,Kolkata
+MER_0630,"Bath, Sarna and Ramanathan",fashion,Kolkata
+MER_0631,Mital-Kata,grocery,Delhi
+MER_0632,Tak PLC,grocery,Kolkata
+MER_0633,"Sangha, Barad and Dara",travel,Noida
+MER_0634,"Bora, Kari and Om",grocery,Mumbai
+MER_0635,Lalla and Sons,electronics,Kolkata
+MER_0636,Sharma PLC,grocery,Mumbai
+MER_0637,Raj-Sharma,grocery,Delhi
+MER_0638,Bala-Walla,fashion,Noida
+MER_0639,Mani-Deol,travel,Pune
+MER_0640,Khosla-Chander,food,Pune
+MER_0641,Ram-Sarkar,electronics,Delhi
+MER_0642,Acharya-Khanna,grocery,Pune
+MER_0643,Goswami Ltd,food,Delhi
+MER_0644,"More, Varughese and Loke",food,Pune
+MER_0645,Wagle-Wadhwa,grocery,Delhi
+MER_0646,"Ramanathan, Shere and Pall",food,Pune
+MER_0647,"Memon, Bava and Dyal",utilities,Kolkata
+MER_0648,"Dutt, Sem and Shetty",fashion,Pune
+MER_0649,Deol-Grover,fashion,Noida
+MER_0650,"Sankar, Virk and Nori",fashion,Pune
+MER_0651,"Kapoor, Kala and Borde",grocery,Pune
+MER_0652,"Dani, Keer and Verma",utilities,Kolkata
+MER_0653,Bassi-Naik,utilities,Delhi
+MER_0654,"Sen, Din and Keer",electronics,Pune
+MER_0655,Ahuja-Kuruvilla,food,Noida
+MER_0656,Arora-Dar,electronics,Delhi
+MER_0657,"Chanda, Merchant and Srivastava",fashion,Mumbai
+MER_0658,Palan Inc,electronics,Noida
+MER_0659,Devi-Lanka,grocery,Pune
+MER_0660,Balasubramanian Ltd,grocery,Delhi
+MER_0661,"Rajan, Rout and Shere",electronics,Noida
+MER_0662,"Sathe, Bhavsar and Khurana",grocery,Noida
+MER_0663,Barad-Saha,food,Pune
+MER_0664,Sinha PLC,fashion,Mumbai
+MER_0665,Bahri-Majumdar,utilities,Delhi
+MER_0666,Chakraborty-Nagarajan,utilities,Mumbai
+MER_0667,Pandit and Sons,electronics,Noida
+MER_0668,Purohit-Konda,fashion,Delhi
+MER_0669,"Krishnamurthy, Lala and Bajwa",grocery,Mumbai
+MER_0670,Munshi-Sangha,electronics,Delhi
+MER_0671,"Naidu, Tara and Mukherjee",travel,Pune
+MER_0672,"Wali, Kaur and Grover",travel,Delhi
+MER_0673,"Bhatt, Loyal and Dar",grocery,Mumbai
+MER_0674,Jaggi-Baral,grocery,Mumbai
+MER_0675,Misra PLC,fashion,Kolkata
+MER_0676,Varkey-Taneja,food,Noida
+MER_0677,"Lalla, Kale and Madan",grocery,Delhi
+MER_0678,Gulati and Sons,travel,Pune
+MER_0679,Mukhopadhyay Ltd,electronics,Noida
+MER_0680,"Kakar, Sarin and Bora",utilities,Kolkata
+MER_0681,"Raju, Dyal and Raj",electronics,Noida
+MER_0682,"Rajagopalan, Vora and Baral",electronics,Noida
+MER_0683,Chatterjee-Mander,fashion,Delhi
+MER_0684,"Goel, Manne and Chokshi",grocery,Mumbai
+MER_0685,Kara-Patil,electronics,Kolkata
+MER_0686,"Dasgupta, Kata and Munshi",electronics,Noida
+MER_0687,"Narula, Sarkar and Handa",utilities,Noida
+MER_0688,Shere-Roy,grocery,Mumbai
+MER_0689,"Naidu, Gour and Dyal",travel,Noida
+MER_0690,Basak Ltd,utilities,Delhi
+MER_0691,"Wagle, Saha and Kaur",grocery,Kolkata
+MER_0692,Kata Inc,grocery,Delhi
+MER_0693,Mishra-Karnik,grocery,Noida
+MER_0694,Loyal Ltd,fashion,Kolkata
+MER_0695,Deshmukh LLC,fashion,Noida
+MER_0696,"Srinivasan, Mutti and Chada",electronics,Kolkata
+MER_0697,Nori-Samra,grocery,Noida
+MER_0698,"Varkey, Gandhi and Bahri",electronics,Noida
+MER_0699,Mistry Inc,fashion,Noida
+MER_0700,"Mohanty, Hayer and Dave",food,Pune
+MER_0701,Pai Ltd,grocery,Noida
+MER_0702,Agrawal-Misra,electronics,Noida
+MER_0703,Parmar Ltd,utilities,Kolkata
+MER_0704,Kaul Inc,fashion,Mumbai
+MER_0705,Kade-Kulkarni,travel,Mumbai
+MER_0706,"Choudhry, Kulkarni and Parekh",fashion,Noida
+MER_0707,"Sarma, Agrawal and Bhargava",electronics,Mumbai
+MER_0708,Bose-Bhavsar,electronics,Kolkata
+MER_0709,Gade-Pai,travel,Mumbai
+MER_0710,Dutt-Mall,fashion,Kolkata
+MER_0711,"Mall, Kara and Mangat",travel,Pune
+MER_0712,"Swaminathan, Char and Kapoor",grocery,Noida
+MER_0713,Borra-Sandhu,fashion,Kolkata
+MER_0714,"Vohra, Banik and Mahajan",food,Pune
+MER_0715,Suresh PLC,travel,Noida
+MER_0716,Modi Group,fashion,Noida
+MER_0717,Kari-Brar,utilities,Delhi
+MER_0718,"Cheema, Dani and Luthra",utilities,Kolkata
+MER_0719,"Parmar, Korpal and Johal",fashion,Noida
+MER_0720,Dhawan LLC,travel,Pune
+MER_0721,Nayak PLC,utilities,Pune
+MER_0722,Samra-Madan,utilities,Noida
+MER_0723,"Walia, Malhotra and Kumer",fashion,Kolkata
+MER_0724,Lalla-Dalal,food,Mumbai
+MER_0725,Gera Inc,electronics,Kolkata
+MER_0726,Biswas Ltd,travel,Noida
+MER_0727,"Chaudhuri, Buch and Bakshi",fashion,Pune
+MER_0728,"Morar, Kalla and Zacharia",grocery,Mumbai
+MER_0729,Dubey LLC,utilities,Noida
+MER_0730,"Bhatt, Tripathi and Basu",travel,Pune
+MER_0731,Bobal-Anne,fashion,Mumbai
+MER_0732,Lala-Dubey,food,Delhi
+MER_0733,"Dara, Dara and Kata",fashion,Pune
+MER_0734,Grewal-Behl,travel,Noida
+MER_0735,Bhattacharyya Group,fashion,Noida
+MER_0736,Issac-Grover,utilities,Kolkata
+MER_0737,Korpal PLC,grocery,Kolkata
+MER_0738,"Dalal, Narang and Chandra",travel,Pune
+MER_0739,Parekh-Jain,fashion,Delhi
+MER_0740,Ramakrishnan Group,fashion,Pune
+MER_0741,Baral Group,fashion,Noida
+MER_0742,Biswas Inc,electronics,Pune
+MER_0743,Sanghvi-Biswas,food,Mumbai
+MER_0744,"Chad, Murty and Verma",electronics,Mumbai
+MER_0745,"De, Ahluwalia and Ahluwalia",travel,Mumbai
+MER_0746,Dhar and Sons,travel,Pune
+MER_0747,"Sawhney, Banik and Jhaveri",utilities,Mumbai
+MER_0748,Thaker Ltd,utilities,Noida
+MER_0749,Nadig Inc,fashion,Noida
+MER_0750,"Subramaniam, Kadakia and Chandran",food,Kolkata
+MER_0751,Guha-Lal,utilities,Pune
+MER_0752,"Sarraf, Keer and Sibal",electronics,Kolkata
+MER_0753,Hora LLC,food,Mumbai
+MER_0754,Upadhyay-Pandit,utilities,Noida
+MER_0755,Chopra Inc,electronics,Mumbai
+MER_0756,"Menon, Kant and Bassi",electronics,Pune
+MER_0757,"Divan, Das and Kumer",travel,Kolkata
+MER_0758,Vig LLC,electronics,Mumbai
+MER_0759,Kalita-Choudhury,grocery,Mumbai
+MER_0760,"Dutta, Prabhakar and Bala",travel,Delhi
+MER_0761,Balakrishnan and Sons,electronics,Pune
+MER_0762,"Char, Pandit and Shankar",utilities,Pune
+MER_0763,Gokhale and Sons,electronics,Kolkata
+MER_0764,Bath Inc,electronics,Mumbai
+MER_0765,Sami PLC,fashion,Noida
+MER_0766,"Madan, Bahl and Mani",utilities,Mumbai
+MER_0767,Sarma-Karpe,travel,Kolkata
+MER_0768,Gandhi Group,fashion,Kolkata
+MER_0769,Sengupta-Johal,utilities,Pune
+MER_0770,Amble-Kurian,electronics,Kolkata
+MER_0771,Mammen-Prakash,grocery,Pune
+MER_0772,"Dubey, Jain and Upadhyay",grocery,Pune
+MER_0773,Saran-Nazareth,utilities,Kolkata
+MER_0774,"Jhaveri, Mitter and Sodhi",electronics,Mumbai
+MER_0775,Mitra-Babu,food,Pune
+MER_0776,Comar PLC,food,Noida
+MER_0777,Kakar PLC,food,Kolkata
+MER_0778,Rajagopalan-Memon,food,Delhi
+MER_0779,Borde-Vasa,travel,Delhi
+MER_0780,Majumdar-Krishnamurthy,fashion,Noida
+MER_0781,Munshi-Varma,utilities,Kolkata
+MER_0782,Karpe-Warrior,grocery,Delhi
+MER_0783,Warrior and Sons,travel,Kolkata
+MER_0784,Setty Inc,utilities,Noida
+MER_0785,Doctor-Mital,utilities,Pune
+MER_0786,Ray Group,grocery,Delhi
+MER_0787,"Aurora, Basak and Narayanan",electronics,Delhi
+MER_0788,"Kakar, Sheth and Gera",travel,Noida
+MER_0789,Venkataraman-Shah,travel,Noida
+MER_0790,Memon PLC,travel,Delhi
+MER_0791,Suri-Mani,travel,Noida
+MER_0792,Acharya-Ratta,grocery,Delhi
+MER_0793,"Narula, Dixit and Batra",fashion,Kolkata
+MER_0794,"Chad, Verma and Divan",food,Pune
+MER_0795,Bawa Inc,travel,Kolkata
+MER_0796,"Bhatnagar, Dyal and Lata",utilities,Delhi
+MER_0797,Master Group,food,Noida
+MER_0798,"Gopal, Sur and Shanker",travel,Mumbai
+MER_0799,"Bedi, Gala and Goel",food,Noida
+MER_0800,Bhatti-Kunda,grocery,Noida
